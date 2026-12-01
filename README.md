@@ -83,4 +83,13 @@ npm run build
 | T10 | Testar em tela estreita | Aprovado | Layout responsivo em telas menores que 768px |
 
 ## Capturas de tela
-*(Adicione aqui as capturas de tela da listagem de livros e do card de detalhes após rodar `npm run dev`.)*
+
+<img width="675" height="379" alt="image" src="https://github.com/user-attachments/assets/5d4cabd0-d199-4259-8760-92613e49f697" />
+
+<img width="669" height="382" alt="image" src="https://github.com/user-attachments/assets/a8009466-c8d5-46e3-a85f-5896a6ed8206" />
+
+<img width="862" height="432" alt="image" src="https://github.com/user-attachments/assets/b38c6a89-7c60-49ce-a998-7185c5c2e27d" />
+
+<img width="772" height="428" alt="image" src="https://github.com/user-attachments/assets/0a2d20cb-195a-46d1-8f52-a13ae607b8f0" />
+
+<img width="384" height="337" alt="image" src="https://github.com/user-attachments/assets/9ff1aca8-355d-4500-9b1e-d37be78899c2" />
