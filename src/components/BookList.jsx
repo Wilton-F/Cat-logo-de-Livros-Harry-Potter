@@ -1,0 +1,1 @@
+/* renderiza a lista de livros recebida, exibindo somente título e ano de publicação (sem capa ou descrição na lista). */

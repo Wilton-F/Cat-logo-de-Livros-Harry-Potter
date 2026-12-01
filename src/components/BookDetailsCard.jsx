@@ -1,0 +1,1 @@
+/* exibe o card do livro selecionado com título, ano, capa (cover), descrição (description) e número de páginas (pages, quando disponível), além de um botão para fechar/limpar a seleção e voltar à lista sem refazer a busca. */

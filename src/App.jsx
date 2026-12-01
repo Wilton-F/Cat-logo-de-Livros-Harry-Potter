@@ -1,0 +1,1 @@
+/* guarda os estados principais (books, selectedBook, loading, error) e coordena a chamada à API e a renderização condicional. */
